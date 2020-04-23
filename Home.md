@@ -21,7 +21,6 @@
 - [https://mvnrepository.com/search?q=com.buession](https://mvnrepository.com/search?q=com.buession)
 
 ## Documentation
----
 
 - 参考文档 [https://www.buession.com/](https://www.buession.com/)
 - API Reference [https://www.buession.com/doc/](https://www.buession.com/doc/)
